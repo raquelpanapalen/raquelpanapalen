@@ -1,15 +1,21 @@
-### It's me, hi! I'm Raquel 👋
+### Hi, I'm Raquel 👋
 
-- 🔭 Senior AI Engineer at SmartStream
-- 🎓 Dipl.Ing. MSc in Data Science and Machine Learning at TU Wien (Vienna, Austria) / BSc in Telecommunications Engineering at UPC (Barcelona, Spain)
-- 💬 I work on Agentic AI, LLMs and VLMs, with a background in Machine Learning, Deep Learning, Computer Vision and NLP
-- 😄 Pronouns: she/her
-- 📫 How to reach me: [LinkedIn](https://linkedin.com/in/raquel-panadero-palenzuela)
-  
-#### Languages and Tools
+Senior AI/ML Engineer at **SmartStream** in Vienna. I build AI agents that are cheap, verifiable and hard to break:
+answers with verified citations, prompt-injection defenses, and stage-by-stage evaluation.
 
-Python · PyTorch · Hugging Face · LangChain · LangGraph · Pydantic AI · MCP · RAG · Fine-tuning · AWS · Amazon Bedrock · Docker · Terraform · FastAPI · MLflow · Weights & Biases · Git
+**Selected work**
+- [video-transformer-pruning](https://github.com/raquelpanapalen/video-transformer-pruning): code for my WACV 2025 paper. Importance-guided interpretability and layer pruning for video transformers: −23.5% FLOPs on Video Swin for about 1% accuracy
+- [bitgn-ecom1](https://github.com/raquelpanapalen/bitgn-ecom1) / [bitgn-pac1](https://github.com/raquelpanapalen/bitgn-pac1): a cheap model in a tight Pydantic AI harness, ~97% on PROD at $0.16–0.20 per run
+- [harness_lab](https://github.com/raquelpanapalen/harness_lab): security-incident agent harness with an offline replay and evaluation lab
+- [paperQuest](https://github.com/raquelpanapalen/paperQuest): CLEF 2025 CheckThat! scientific claim detection and retrieval
 
-<!--
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=raquelpanapalen&show_icons=true&locale=en&layout=donut" alt="raquelpanapalen" /></p>
--->
+**Publications**
+- *Importance-Guided Interpretability and Pruning for Video Transformers in Driver Action Recognition*, WACV 2025 · [paper](https://openaccess.thecvf.com/content/WACV2025/html/Palenzuela_Importance-Guided_Interpretability_and_Pruning_for_Video_Transformers_in_Driver_Action_WACV_2025_paper.html) · [code](https://github.com/raquelpanapalen/video-transformer-pruning)
+- *Beyond Metadata: A Unified Multimodal Framework for Automated Broadcast Orchestration*, IBC 2026
+- *Measuring and Predicting the Quality of a Join for Data Discovery*, IEEE TKDE
+- *Cyclist Trajectory Prediction from an Ego-Vehicle Camera Using Recurrent Neural Networks*, OAGM 2023
+
+**Stack**: Python · PyTorch · Hugging Face · Pydantic AI · LangChain / LangGraph · MCP · RAG · AWS (Bedrock) · Terraform · Docker · FastAPI
+
+🎓 MSc Data Science & AI, TU Wien (with honors) · BSc Telecommunications Engineering, UPC  
+✅ Claude Certified Developer · 😄 she/her · 📫 [LinkedIn](https://linkedin.com/in/raquel-panadero-palenzuela)
