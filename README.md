@@ -18,4 +18,4 @@ answers with verified citations, prompt-injection defenses, and stage-by-stage e
 **Stack**: Python · PyTorch · Hugging Face · Pydantic AI · LangChain / LangGraph · MCP · RAG · AWS (Bedrock) · Terraform · Docker · FastAPI
 
 🎓 MSc Data Science & AI, TU Wien (with honors) · BSc Telecommunications Engineering, UPC  
-✅ Claude Certified Developer · 😄 she/her · 📫 [LinkedIn](https://linkedin.com/in/raquel-panadero-palenzuela)
+✅ Claude Certified Developer · 😄 she/her · 📫 [LinkedIn](https://linkedin.com/in/raquel-panadero-palenzuela) · [raquel.panapalen@gmail.com](mailto:raquel.panapalen@gmail.com)
